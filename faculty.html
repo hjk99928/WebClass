@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#273775">
+<meta name="description" content="상명대학교 소프트웨어학과 — 공지와 마감, 교육과정, 교수와 연구실, 학과 안내">
+<title>교수와 연구실 | 상명대학교 소프트웨어학과</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://hangeul.pstatic.net/hangeul_static/css/nanum-square.css">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">본문 바로가기</a>
+
+<header class="topbar">
+  <button class="menu-btn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="sidebar"><span></span></button>
+  <a class="topbar-title" href="index.html">소프트웨어학과</a>
+</header>
+<div class="scrim"></div>
+
+<nav class="sidebar" id="sidebar" aria-label="주 메뉴">
+  <a class="brand" href="index.html"><small>상명대학교</small><strong>소프트웨어학과</strong></a>
+  <ul class="gnb">
+    <li>
+      <button aria-expanded="false" aria-controls="sub-about">학과 안내<svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+      <div class="sub" id="sub-about"><ul><li><a href="about.html#objective">교육목표</a></li><li><a href="about.html#career">졸업 후 진로</a></li><li><a href="about.html#history">학과연혁</a></li><li><a href="about.html#office">학과사무실</a></li></ul></div>
+    </li>
+    <li><a href="faculty.html" aria-current="page">교수와 연구실</a></li>
+    <li><a href="curriculum.html">교육과정</a></li>
+    <li><a href="notice.html">공지사항</a></li>
+  </ul>
+  <div class="util">
+    <a href="https://www.smu.ac.kr" target="_blank" rel="noopener">상명대학교 ↗</a>
+    <a href="https://portal.smu.ac.kr" target="_blank" rel="noopener">샘물포털시스템 ↗</a>
+  </div>
+</nav>
+
+<main class="main" id="content">
+<div class="page">
+    <header class="page-head">
+      <p class="crumb">소프트웨어학과</p>
+      <h1>교수와 연구실</h1>
+      
+      <span class="page-mark" aria-hidden="true"><span class="mcol"><i>ㄱ</i><i>ㅛ</i><i></i></span><span class="mcol"><i>ㅅ</i><i>ㅜ</i><i></i></span><span class="mcol"><i>ㅇ</i><i>ㅘ</i><i></i></span><span class="gap"></span><span class="mcol"><i>ㅇ</i><i>ㅕ</i><i>ㄴ</i></span><span class="mcol"><i>ㄱ</i><i>ㅜ</i><i></i></span><span class="mcol"><i>ㅅ</i><i>ㅣ</i><i>ㄹ</i></span></span>
+    </header>
+    <div class="page-body">
+      <section class="block" aria-labelledby="h-faculty">
+        <div class="block-head">
+          <h2 id="h-faculty">교수진</h2>
+          <div class="finder" hidden>
+            <label for="q" class="sr-only">이름이나 연구분야로 교수 찾기</label>
+            <input id="q" type="search" placeholder="이름이나 연구분야로 찾기" autocomplete="off">
+            <span class="finder-count num" id="qCount" aria-live="polite">7명</span>
+          </div>
+        </div>
+        <table class="roster">
+          <thead><tr>
+            <th scope="col">이름</th><th scope="col">연구분야</th><th scope="col" class="room-col">연구실</th><th scope="col">전화</th><th scope="col">이메일</th>
+          </tr></thead>
+          <tbody id="roster">
+            <tr data-search="백선욱 컴퓨터공학(PhD) / 국제개발학(MSc) 한누리관 I612">
+              <td class="name">백선욱</td>
+              <td class="field-cell">컴퓨터공학(PhD) / 국제개발학(MSc)</td>
+              <td class="room-col" data-label="연구실">한누리관 I612</td>
+              <td data-label="전화"><span class="num">041-000-1001</span></td>
+              <td data-label="이메일"><a href="mailto:professor01@example.com">professor01@example.com</a></td>
+            </tr>
+            <tr data-search="김현철 인터넷 시스템 엔지니어링 한누리관 I616">
+              <td class="name">김현철</td>
+              <td class="field-cell">인터넷 시스템 엔지니어링</td>
+              <td class="room-col" data-label="연구실">한누리관 I616</td>
+              <td data-label="전화"><span class="num">041-000-1002</span></td>
+              <td data-label="이메일"><a href="mailto:professor02@example.com">professor02@example.com</a></td>
+            </tr>
+            <tr data-search="배동성  한누리관 I613">
+              <td class="name">배동성</td>
+              <td class="field-cell"><span class="none">-</span></td>
+              <td class="room-col" data-label="연구실">한누리관 I613</td>
+              <td data-label="전화"><span class="num">041-000-1003</span></td>
+              <td data-label="이메일"><a href="mailto:professor03@example.com">professor03@example.com</a></td>
+            </tr>
+            <tr data-search="성광제 상태추정 및 자료동화 한누리관 I614">
+              <td class="name">성광제</td>
+              <td class="field-cell">상태추정 및 자료동화</td>
+              <td class="room-col" data-label="연구실">한누리관 I614</td>
+              <td data-label="전화"><span class="num">041-000-1004</span></td>
+              <td data-label="이메일"><a href="mailto:professor04@example.com">professor04@example.com</a></td>
+            </tr>
+            <tr data-search="이성주 기계학습 및 지식처리 한누리관 I615">
+              <td class="name">이성주</td>
+              <td class="field-cell">기계학습 및 지식처리</td>
+              <td class="room-col" data-label="연구실">한누리관 I615</td>
+              <td data-label="전화"><span class="num">041-000-1005</span></td>
+              <td data-label="이메일"><a href="mailto:professor05@example.com">professor05@example.com</a></td>
+            </tr>
+            <tr data-search="양희경 컴퓨터그래픽스 및 생성형 인공지능 한누리관 I617">
+              <td class="name">양희경</td>
+              <td class="field-cell">컴퓨터그래픽스 및 생성형 인공지능</td>
+              <td class="room-col" data-label="연구실">한누리관 I617</td>
+              <td data-label="전화"><span class="num">041-000-1006</span></td>
+              <td data-label="이메일"><a href="mailto:professor06@example.com">professor06@example.com</a></td>
+            </tr>
+            <tr data-search="박한샘 인공지능 및 데이터마이닝 식물과학관 N305">
+              <td class="name">박한샘</td>
+              <td class="field-cell">인공지능 및 데이터마이닝</td>
+              <td class="room-col" data-label="연구실">식물과학관 N305</td>
+              <td data-label="전화"><span class="num">041-000-1007</span></td>
+              <td data-label="이메일"><a href="mailto:professor07@example.com">professor07@example.com</a></td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="roster-empty" id="qEmpty" hidden>찾는 교수가 없습니다. 이름이나 다른 연구분야로 찾아 보세요.</p>
+      </section>
+
+      <section class="block" aria-labelledby="h-labs">
+        <h2 id="h-labs">연구실</h2>
+        <ul>
+          <li class="lab">
+            <div>
+              <h3>LOG:Lab</h3>
+              <p>기계학습 및 지식처리, 이성주 교수</p>
+            </div>
+            <a class="btn" href="https://www.smu.ac.kr/software/laboratory/laboratory.do?mode=view&amp;articleNo=715998" target="_blank" rel="noopener">연구실 소개 ↗</a>
+          </li>
+          <li class="lab">
+            <div>
+              <h3>DSPlab</h3>
+              <p>배동성 교수</p>
+            </div>
+            <a class="btn" href="https://www.smu.ac.kr/software/laboratory/laboratory.do?mode=view&amp;articleNo=761982" target="_blank" rel="noopener">연구실 소개 ↗</a>
+          </li>
+        </ul>
+      </section>
+    </div>
+    <footer class="site-footer">
+      <span>상명대학교 소프트웨어학과</span>
+      <span>충남 천안시 동남구 상명대길 31 한누리관 309호</span>
+      <span>041-000-0000</span>
+      <p class="credit">로고 출처: 상명대학교 공식 상징. 내용 출처: 소프트웨어학과 홈페이지(software.smu.ac.kr, 2026년 12월 12일 확인). 전화번호와 이메일은 예시 값입니다.</p>
+    </footer>
+  </div>
+</main>
+</body>
+</html>
